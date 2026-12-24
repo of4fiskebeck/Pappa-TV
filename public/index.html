@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Per-Einars Tekst TV</title>
+<meta name="description" content="Nyheter fra Finnmark og Nord-Norge som gammeldags tekst-TV">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Per-Einars">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="ikon.png">
+<link rel="apple-touch-icon" href="ikon.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main id="tv"><div id="skjerm" aria-live="polite"></div></main>
+<nav id="fjern" aria-label="Fjernkontroll">
+  <div class="farger">
+    <button data-f="0" class="r"></button><button data-f="1" class="g"></button><button data-f="2" class="y"></button><button data-f="3" class="c"></button>
+  </div>
+  <div class="tall">
+    <button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button><button data-n="4">4</button><button data-n="5">5</button><button data-d="-1" aria-label="Forrige side">▲</button>
+    <button data-n="6">6</button><button data-n="7">7</button><button data-n="8">8</button><button data-n="9">9</button><button data-n="0">0</button><button data-d="1" aria-label="Neste side">▼</button>
+  </div>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+{
+ "_hjelp": "Legg til, fjern eller endre kilder her. Er det flere url-er i en feed, brukes den første som svarer. kat: varanger, finnmark, troms, nordland, nord, norge, verden, nordsport, sport. fast=1: alle saker blir i kategorien. timer: hvor gamle saker som tas med (ellers 72).",
+ "kilder": [
+  {
+   "id": "varangeravisa",
+   "navn": "Varangeravisa",
+   "fast": 1,
+   "timer": 240,
+   "feeds": [
+    {
+     "kat": "varanger",
+     "url": [
+      "https://varangeravisa.no/feed/",
+      "https://www.varangeravisa.no/feed/",
+      "https://varangeravisa.no/rss",
+      "https://varangeravisa.no/?feed=rss2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barentshavet",
+   "navn": "Barentshavet",
+   "fast": 1,
+   "timer": 240,
+   "feeds": [
+    {
+     "kat": "varanger",
+     "url": [
+      "https://barentshavet.net/feed/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sva",
+   "navn": "Sør-Varanger Avis",
+   "fast": 1,
+   "timer": 168,
+   "feeds": [
+    {
+     "kat": "varanger",
+     "url": [
+      "https://www.sva.no/service/rich-rss",
+      "https://www.sva.no/rss",
+      "https://www.sva.no/feed/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ifinnmark",
+   "navn": "iFinnmark",
+   "feeds": [
+    {
+     "kat": "finnmark",
+     "url": [
+      "https://www.ifinnmark.no/service/rich-rss",
+      "https://www.ifinnmark.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "altaposten",
+   "navn": "Altaposten",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "finnmark",
+     "url": [
+      "https://www.altaposten.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nrk",
+   "navn": "NRK",
+   "feeds": [
+    {
+     "kat": "nord",
+     "url": [
+      "https://www.nrk.no/tromsogfinnmark/toppsaker.rss"
+     ]
+    },
+    {
+     "kat": "nordland",
+     "url": [
+      "https://www.nrk.no/nordland/toppsaker.rss"
+     ]
+    },
+    {
+     "kat": "nord",
+     "url": [
+      "https://www.nrk.no/sapmi/toppsaker.rss",
+      "https://www.nrk.no/sapmi/oddasat.rss"
+     ]
+    },
+    {
+     "kat": "norge",
+     "url": [
+      "https://www.nrk.no/toppsaker.rss"
+     ]
+    },
+    {
+     "kat": "verden",
+     "url": [
+      "https://www.nrk.no/urix/toppsaker.rss"
+     ]
+    },
+    {
+     "kat": "sport",
+     "url": [
+      "https://www.nrk.no/sport/toppsaker.rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nordlys",
+   "navn": "Nordlys",
+   "feeds": [
+    {
+     "kat": "troms",
+     "url": [
+      "https://www.nordlys.no/service/rich-rss",
+      "https://www.nordlys.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itromso",
+   "navn": "iTromsø",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "troms",
+     "url": [
+      "https://www.itromso.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ht",
+   "navn": "Harstad Tidende",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "troms",
+     "url": [
+      "https://www.ht.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "folkebladet",
+   "navn": "Folkebladet",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "troms",
+     "url": [
+      "https://www.folkebladet.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "an",
+   "navn": "Avisa Nordland",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "nordland",
+     "url": [
+      "https://www.an.no/service/rich-rss",
+      "https://www.an.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ranablad",
+   "navn": "Rana Blad",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "nordland",
+     "url": [
+      "https://www.ranablad.no/service/rich-rss",
+      "https://www.ranablad.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lofotposten",
+   "navn": "Lofotposten",
+   "fast": 1,
+   "feeds": [
+    {
+     "kat": "nordland",
+     "url": [
+      "https://www.lofotposten.no/service/rich-rss",
+      "https://www.lofotposten.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kystogfjord",
+   "navn": "Kyst og Fjord",
+   "feeds": [
+    {
+     "kat": "nord",
+     "url": [
+      "https://www.kystogfjord.no/rss"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barentsobserver",
+   "navn": "Barents Observer",
+   "timer": 168,
+   "feeds": [
+    {
+     "kat": "nord",
+     "url": [
+      "https://www.thebarentsobserver.com/?lab_viewport=rss",
+      "https://www.thebarentsobserver.com/rss",
+      "https://www.thebarentsobserver.com/feed/",
+      "https://www.thebarentsobserver.com/rss.xml"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aftenposten",
+   "navn": "Aftenposten",
+   "feeds": [
+    {
+     "kat": "norge",
+     "url": [
+      "https://www.aftenposten.no/rss"
+     ]
+    }
+   ]
+  }
+ ],
+ "steder": {
+  "finnmark": [
+   ["Vadsø", 70.07, 29.75],
+   ["Vardø", 70.37, 31.11],
+   ["Kirkenes", 69.73, 30.05],
+   ["Tana bru", 70.2, 28.19],
+   ["Båtsfjord", 70.63, 29.72],
+   ["Berlevåg", 70.86, 29.09],
+   ["Mehamn", 71.03, 27.85],
+   ["Honningsvåg", 70.98, 25.97],
+   ["Lakselv", 70.05, 24.97],
+   ["Karasjok", 69.47, 25.51],
+   ["Kautokeino", 69.01, 23.04],
+   ["Alta", 69.97, 23.27],
+   ["Hammerfest", 70.66, 23.68]
+  ],
+  "troms": [
+   ["Tromsø", 69.65, 18.96],
+   ["Skjervøy", 70.03, 20.97],
+   ["Storslett", 69.77, 21.03],
+   ["Lyngseidet", 69.58, 20.22],
+   ["Nordkjosbotn", 69.22, 19.55],
+   ["Bardufoss", 69.06, 18.52],
+   ["Finnsnes", 69.23, 17.98],
+   ["Harstad", 68.8, 16.54]
+  ],
+  "nordland": [
+   ["Bodø", 67.28, 14.4],
+   ["Narvik", 68.44, 17.43],
+   ["Andenes", 69.31, 16.12],
+   ["Sortland", 68.69, 15.41],
+   ["Svolvær", 68.23, 14.57],
+   ["Leknes", 68.15, 13.61],
+   ["Fauske", 67.26, 15.39],
+   ["Mo i Rana", 66.31, 14.14],
+   ["Sandnessjøen", 66.02, 12.63],
+   ["Brønnøysund", 65.47, 12.21]
+  ],
+  "norge": [
+   ["Longyearbyen", 78.22, 15.64],
+   ["Trondheim", 63.43, 10.4],
+   ["Ålesund", 62.47, 6.15],
+   ["Lillehammer", 61.12, 10.47],
+   ["Bergen", 60.39, 5.32],
+   ["Oslo", 59.91, 10.75],
+   ["Stavanger", 58.97, 5.73],
+   ["Kristiansand", 58.15, 8.0]
+  ]
+ },
+ "flyplasser": [
+  "VDS",
+  "VAW",
+  "KKN",
+  "ALF",
+  "HFT",
+  "LKL",
+  "TOS",
+  "BOO"
+ ]
+}
