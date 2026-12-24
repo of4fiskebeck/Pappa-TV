@@ -49,6 +49,7 @@ export function gjettKat(sak, kategorier, standard, fast) {
 }
 // Leserinnlegg, reklame og lignende hører ikke hjemme på tekst-TV
 const uaktuell = u => /\/(meninger|mening|opinions?|debatt|ytring|leder|kommentar|kronikk|ordetfritt|annonse|annonsorinnhold|partnerstudio|dodsfall)(\/|$)/i.test(u.split(/[?#]/)[0]);
+const UTEN = /^(leserinnlegg|leder|debatt|kronikk|kommentar|annonse) ?:|quiz|julekalender/i;
 
 export function lesFeed(xml, kilde, kat, fast) {
   const ut = [];
@@ -57,7 +58,7 @@ export function lesFeed(xml, kilde, kat, fast) {
     let lenke = rens(felt(x, 'link'));
     if (!lenke) lenke = dekod(x.match(/<link[^>]*href=["']([^"']+)/i)?.[1] || '');
     if (!/^https?:\/\//.test(lenke)) lenke = rens(felt(x, 'guid'));
-    if (!tittel || !/^https?:\/\//.test(lenke) || uaktuell(lenke) || /^(leserinnlegg|leder|debatt|kronikk|kommentar|annonse) ?:/i.test(tittel)) continue;
+    if (!tittel || !/^https?:\/\//.test(lenke) || uaktuell(lenke) || UTEN.test(tittel)) continue;
     const t = Date.parse(rens(felt(x, 'pubDate') || felt(x, 'published') || felt(x, 'dc:date') || felt(x, 'updated')));
     const kategorier = [...x.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map(m => rens(m[1])).join(' ');
     let ingress = rens(felt(x, 'description') || felt(x, 'summary'));

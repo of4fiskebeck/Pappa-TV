@@ -288,7 +288,7 @@ tv.addEventListener('touchend', e => { if (sx === null) return; const dx = e.cha
 
 /* ---------- skalering: fyller mobilen, 4:3 på stor skjerm ---------- */
 function skaler() {
-  const b = tv.clientWidth, h = tv.clientHeight; let w = b, hh = Math.min(h, b * 1.45);
+  const b = tv.clientWidth, h = tv.clientHeight; let w = b - 12, hh = Math.min(h, b * 1.45);
   if (b > h * 4 / 3) { hh = h; w = h * 4 / 3; }
   skjerm.style.transform = `translate(${(b - w) / 2}px,${Math.max(0, (h - hh) / 2)}px) scale(${w / 640},${hh / 850})`;
 }
