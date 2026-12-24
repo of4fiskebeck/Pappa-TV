@@ -159,6 +159,7 @@ async function main() {
   const ut = { oppdatert: Date.now(), kilder, saker, vaer: vaer.length ? vaer : forrige?.vaer || [], fly };
   await mkdir('public/data', { recursive: true });
   await writeFile('public/data/news.json', JSON.stringify(ut));
+  for (const s of saker) console.log(`SAK|${s.kat}|${s.kilde}|${s.tid}|${s.tittel}|${s.ingress.slice(0, 200)}`);
   console.log(`Skrev ${saker.length} saker, ${ut.vaer.length} værsteder. ${KATS.map(k => k + ':' + saker.filter(s => s.kat === k).length).join(' ')}`);
 }
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) await main();

@@ -20,17 +20,23 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - name: Hent nyheter, vær og fly
         run: node scripts/hent.mjs
+      - id: pages
+        name: Er GitHub Pages slått på?
+        run: echo "klar=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages || echo true)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
       - name: La GitHubs egen README-publisering bli ferdig først, så appen havner øverst
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && steps.pages.outputs.klar != 'false'
         run: sleep 120
       - id: deploy
+        if: (steps.pages.outputs.klar != 'false' || github.event_name == 'workflow_dispatch')
         uses: actions/deploy-pages@v4
         continue-on-error: true
       - name: Vent litt hvis GitHub hikket
@@ -42,5 +48,3 @@ jobs:
       - name: Hold tidsplanen i live (GitHub stopper den ellers etter 60 dager uten endringer)
         if: github.event_name == 'schedule'
         run: gh workflow enable oppdater.yml --repo "$GITHUB_REPOSITORY" || true
-        env:
-          GH_TOKEN: ${{ github.token }}
